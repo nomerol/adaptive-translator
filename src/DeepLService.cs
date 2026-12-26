@@ -440,7 +440,7 @@ namespace AdaptiveTranslator
                 if (code == 456)
                 {
                     return TranslationResult.Fail(
-                        "Исчерпан месячный лимит символов DeepL API (HTTP 456).",
+                        "Исчерпан лимит символов DeepL API (HTTP 456).",
                         engine,
                         true);
                 }
