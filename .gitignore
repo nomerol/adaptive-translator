@@ -1,0 +1,19 @@
+# Compiled binaries (download ready-to-run builds from GitHub Releases)
+AdaptiveTranslator.exe
+*.exe
+*.dll
+*.pdb
+
+# Test and temporary output
+deepl_test.txt
+*.log
+*.tmp
+
+# Local editor / OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
