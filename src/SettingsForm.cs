@@ -88,7 +88,7 @@ namespace AdaptiveTranslator
             gy += 24;
 
             LinkLabel apiLink = new LinkLabel();
-            apiLink.Text = "Получить бесплатный ключ DeepL API (1 млн симв. единовременно)";
+            apiLink.Text = "Ключ DeepL API (1 млн символов единовременно)";
             apiLink.AutoSize = true;
             apiLink.Location = new Point(125, gy);
             apiLink.LinkClicked += delegate
